@@ -1,0 +1,703 @@
+
+/* =========================================
+   RECRUITEASE - MANAGE JOBS
+   Professional Responsive Dashboard
+========================================= */
+
+.hr-jobs-page {
+    min-width: 0;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+/* PAGE HEADER */
+
+.hr-jobs-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.hr-page-label {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: #3268ce;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.hr-jobs-header h1 {
+    margin: 0;
+    color: #172033;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.hr-jobs-header p {
+    margin: 8px 0 0;
+    color: #8490a3;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.hr-add-job-btn,
+.hr-submit-btn,
+.hr-empty-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 0 19px;
+    border: none;
+    border-radius: 10px;
+    background: #3268ce;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hr-add-job-btn:hover,
+.hr-submit-btn:hover,
+.hr-empty-add-btn:hover {
+    background: #2455b5;
+    transform: translateY(-1px);
+}
+
+.hr-submit-btn:disabled,
+.hr-cancel-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ERROR MESSAGE */
+
+.hr-error {
+    padding: 14px 17px;
+    margin-bottom: 20px;
+    border: 1px solid #fecaca;
+    border-left: 4px solid #dc2626;
+    border-radius: 10px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 13px;
+}
+
+/* JOB FORM */
+
+.hr-job-form-card {
+    padding: 28px;
+    margin-bottom: 28px;
+    border: 1px solid #e7ecf4;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.035);
+}
+
+.hr-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 26px;
+}
+
+.hr-form-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: #edf4ff;
+    color: #3268ce;
+}
+
+.hr-form-heading h2 {
+    margin: 0 0 5px;
+    color: #172033;
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.hr-form-heading p {
+    margin: 0;
+    color: #8490a3;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.hr-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.hr-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.hr-form-group label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hr-form-group input,
+.hr-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    background: #fbfcfe;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.hr-form-group input:focus,
+.hr-form-group textarea:focus {
+    border-color: #3268ce;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(50, 104, 206, 0.09);
+}
+
+.hr-form-group input::placeholder,
+.hr-form-group textarea::placeholder {
+    color: #a0aaba;
+}
+
+.hr-form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.hr-description-group {
+    margin-top: 21px;
+}
+
+.hr-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.hr-cancel-btn {
+    min-height: 44px;
+    padding: 0 20px;
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    background: #fff;
+    color: #526176;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.hr-cancel-btn:hover {
+    background: #f1f5f9;
+}
+
+/* JOB LISTINGS PANEL */
+
+.hr-jobs-section {
+    padding: 26px;
+    border: 1px solid #e7ecf4;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.035);
+}
+
+.hr-jobs-section-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 17px;
+    margin-bottom: 23px;
+}
+
+.hr-jobs-section-header h2 {
+    margin: 0;
+    color: #172033;
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.hr-jobs-section-header p {
+    margin: 6px 0 0;
+    color: #8490a3;
+    font-size: 13px;
+}
+
+.hr-jobs-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 7px 13px;
+    border-radius: 8px;
+    background: #edf4ff;
+    color: #3268ce;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+/* SEARCH AND REFRESH */
+
+.hr-jobs-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.hr-jobs-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+    height: 50px;
+    box-sizing: border-box;
+    padding: 0 15px;
+    border: 1px solid #dfe6f0;
+    border-radius: 10px;
+    background: #fbfcfe;
+    color: #8794a8;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.hr-jobs-search:focus-within {
+    border-color: #3268ce;
+    box-shadow: 0 0 0 3px rgba(50, 104, 206, 0.09);
+}
+
+.hr-jobs-search input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.hr-jobs-search input:focus {
+    border: none;
+    box-shadow: none;
+}
+
+.hr-jobs-search input::placeholder {
+    color: #9aa6b7;
+}
+
+.hr-jobs-refresh-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+    height: 50px;
+    padding: 0 18px;
+    border: 1px solid #dfe6f0;
+    border-radius: 10px;
+    background: #fff;
+    color: #526176;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.hr-jobs-refresh-btn:hover {
+    border-color: #3268ce;
+    background: #f4f7ff;
+    color: #3268ce;
+}
+
+.hr-jobs-refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* JOB GRID */
+
+.hr-jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* JOB CARD */
+
+.hr-job-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #e7ecf4;
+    border-radius: 14px;
+    background: #fff;
+    transition: transform 0.2s ease, border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.hr-job-card:hover {
+    transform: translateY(-3px);
+    border-color: #c5d9fa;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.hr-job-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 19px;
+}
+
+.hr-job-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #edf4ff;
+    color: #3268ce;
+}
+
+.hr-job-badge {
+    padding: 7px 10px;
+    border-radius: 7px;
+    background: #edf7f1;
+    color: #188653;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.hr-job-card h3 {
+    margin: 0 0 16px;
+    color: #172033;
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.hr-job-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.hr-job-meta p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    color: #718096;
+    font-size: 13px;
+}
+
+.hr-job-meta svg {
+    flex-shrink: 0;
+    color: #3268ce;
+}
+
+.hr-job-description {
+    flex: 1;
+    padding-top: 15px;
+    margin-bottom: 18px;
+    border-top: 1px solid #edf0f5;
+    color: #758297;
+    font-size: 13px;
+    line-height: 1.75;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* JOB ACTIONS */
+
+.hr-job-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding-top: 16px;
+    border-top: 1px solid #edf0f5;
+}
+
+.hr-applicants-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+    min-height: 40px;
+    gap: 8px;
+    padding: 0 14px;
+    border: 1px solid #c9dcff;
+    border-radius: 9px;
+    background: #edf4ff;
+    color: #2459b9;
+    font-size: 13px;
+    font-weight: 750;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.hr-applicants-btn:hover {
+    background: #dceaff;
+    border-color: #a8c7ff;
+}
+
+.hr-secondary-actions {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+.hr-edit-btn,
+.hr-delete-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.hr-edit-btn {
+    border: 1px solid #e0e6ef;
+    background: #f7f9fc;
+    color: #526176;
+}
+
+.hr-edit-btn:hover {
+    background: #edf4ff;
+    border-color: #bfdbfe;
+    color: #2563eb;
+}
+
+.hr-delete-btn {
+    border: 1px solid #fee2e2;
+    background: #fff5f5;
+    color: #dc4545;
+}
+
+.hr-delete-btn:hover {
+    background: #fee2e2;
+    border-color: #fecaca;
+}
+
+/* EMPTY STATE */
+
+.hr-empty-jobs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.hr-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 18px;
+    border-radius: 18px;
+    background: #edf4ff;
+    color: #3268ce;
+}
+
+.hr-empty-jobs h3 {
+    margin: 0 0 9px;
+    color: #172033;
+    font-size: 19px;
+}
+
+.hr-empty-jobs p {
+    max-width: 390px;
+    margin: 0 0 20px;
+    color: #8995a7;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* LOADING */
+
+.hr-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    color: #718096;
+    font-size: 13px;
+}
+
+.hr-spinner {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 13px;
+    border: 3px solid #dbeafe;
+    border-top-color: #3268ce;
+    border-radius: 50%;
+    animation: hr-job-spin 0.8s linear infinite;
+}
+
+@keyframes hr-job-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+    .hr-jobs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .hr-jobs-header {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .hr-jobs-header h1 {
+        font-size: 26px;
+    }
+
+    .hr-jobs-header {
+    align-items: flex-start;
+}
+
+    .hr-jobs-header .hr-add-job-btn {
+    width: auto;
+    min-height: 40px;
+    padding: 0 14px;
+    font-size: 12px;
+    align-self: flex-start;
+    }
+
+    .hr-job-form-card,
+    .hr-jobs-section {
+        padding: 20px;
+    }
+
+    .hr-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hr-job-card {
+        padding: 20px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .hr-jobs-toolbar {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .hr-jobs-search {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 52px;
+        min-height: 52px;
+        box-sizing: border-box;
+        padding: 0 15px;
+        gap: 12px;
+        border: 1px solid #dfe6f0;
+        border-radius: 11px;
+        background: #ffffff;
+    }
+
+    .hr-jobs-search svg {
+        flex-shrink: 0;
+        width: 19px;
+        height: 19px;
+        color: #8490a3;
+    }
+
+    .hr-jobs-search input {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        height: 100%;
+        padding: 0;
+        border: none;
+        outline: none;
+        background: transparent;
+        font-size: 14px;
+        box-shadow: none;
+    }
+
+    .hr-jobs-search input:focus {
+        border: none;
+        box-shadow: none;
+    }
+
+    .hr-jobs-refresh-btn {
+        width: 100%;
+        height: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hr-jobs-header {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hr-jobs-header .hr-add-job-btn {
+        width: fit-content;
+        min-height: 40px;
+        padding: 0 15px;
+        align-self: flex-end;
+        margin-left: auto;
+        font-size: 12px;
+    }
+}
