@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
@@ -31,3 +32,38 @@ build/
 
 ### VS Code ###
 .vscode/
+=======
+
+# Java / Spring Boot
+backend/target/
+*.class
+*.jar
+*.war
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
+# Uploaded resumes and user files
+backend/uploads/
+>>>>>>> 591fe494b9587902f25582bdf9b4134c0849f658
