@@ -145,9 +145,8 @@ public class SecurityConfig {
 
         config.setAllowedOrigins(
             List.of(
-                "http://localhost:5173",
-                "http://10.48.209.181:5173",
-                "https://recruitease-one.vercel.app"
+    "http://localhost:5173",
+    "https://recruitment-management-system-omega.vercel.app"
             )
         );
 
